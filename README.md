@@ -60,6 +60,12 @@ Checklist lengkap: [docs/SEO-CHECKLIST.md](docs/SEO-CHECKLIST.md). Ranking tidak
 
 ## Repo
 
-https://github.com/erikz86/web-template
+https://github.com/ricoreanz/web-template
 
-Lisensi MIT, lihat [LICENSE](LICENSE).
+## License
+
+MIT License © 2027 YourBrand — bebas dipakai, diubah, dan dijual kembali dengan menyertakan lisensi ini. Lihat [LICENSE](LICENSE).
+
+**Designed & Developed by [ricoreanz](https://github.com/ricoreanz)**
+
+Template website umum profesional: 6 varian, dark/white, ID/EN, SEO 4 pilar.
