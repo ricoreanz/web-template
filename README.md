@@ -1,0 +1,60 @@
+# Website Template Umum
+
+Repo profesional template website **umum** — 6 varian siap pakai, bukan terbatas satu niche. Semua varian: **subhalaman lengkap** (produk/layanan/artikel/kontak sesuai varian + privasi + syarat), karakter desain berbeda, **aksesibilitas** (skip-link, aria, fokus keyboard, kontras), form kontak + tombol WhatsApp, placeholder Analytics/GSC, OG image per varian, toggle **dark/white**, **ID/EN**, **SEO Google 4 pilar**, RSS, sitemap multi-URL, robots, 404 + contoh 301.
+
+## 🎬 Demo
+
+Buka **[demo/index.html](demo/index.html)** — galeri varian, klik kartu untuk demo live tiap varian. Atau jalankan lokal:
+
+```bash
+python3 -m http.server 8000
+# buka http://localhost:8000/demo/
+```
+
+## Varian
+
+| Varian | Cocok untuk | Demo |
+|---|---|---|
+| 🚀 Landing Usaha | Untuk usaha & UMKM | [Demo](demo/) → `variants/landing-usaha/` |
+| 🛍️ Toko / Produk | Untuk produk fisik & digital | [Demo](demo/) → `variants/toko-produk/` |
+| 🛠️ Jasa | Untuk jasa & freelance | [Demo](demo/) → `variants/jasa/` |
+| 📚 Blog / Tutorial | Untuk konten & edukasi | [Demo](demo/) → `variants/blog-tutorial/` |
+| 🎯 Affiliate / Promo | Untuk promosi & affiliate | [Demo](demo/) → `variants/affiliate-promo/` |
+| 🎨 Portofolio | Untuk kreator & profesional | [Demo](demo/) → `variants/portofolio/` |
+
+Preview tiap varian (desktop + HP) ada di folder [`previews/`](previews/).
+
+## Struktur
+
+```
+variants/   6 varian (index + subhalaman + privasi/syarat + feed/sitemap/robots)
+sitemap.xml + robots.txt root (demo + semua varian)
+demo/       galeri demo bisa diklik
+docs/       panduan pakai & kustomisasi
+assets/     logo.svg + favicon.svg + og-<varian>.png (1200x630 per varian)
+previews/   screenshot desktop/HP tiap varian
+```
+
+## Cara pakai
+
+1. Pilih varian di `variants/`, salin foldernya.
+2. Ganti `YourBrand`, `example.com`, `YOUR_CODE`, `YOUR_WHATSAPP_NUMBER`, kode GSC/GA4 di semua halaman varian.
+3. Ganti `assets/logo.svg`, perbarui `feed.xml` + `sitemap.xml` dengan domain Anda.
+4. Deploy ke hosting statis apa pun: Cloudflare Pages, Vercel, Netlify, GitHub Pages.
+
+Detail: [docs/CARA-PAKAI.md](docs/CARA-PAKAI.md) · SEO: [docs/SEO-CHECKLIST.md](docs/SEO-CHECKLIST.md)
+
+## SEO Google 4 pilar
+
+1. **Teknis** — GSC, sitemap.xml, robots.txt, HTTPS, URL bersih, 404 + 301.
+2. **On-Page** — keyword/long-tail, title 55–60, meta 150–160, satu H1, WebP+alt, internal linking, E-E-A-T.
+3. **Performa** — mobile-first, LCP <2,5 dtk, INP, CLS, caching/CDN/minify.
+4. **Off-Page/Schema** — JSON-LD LocalBusiness/Product/Article/Person/FAQ, backlink berkualitas anti-spam, Google Business Profile lokal.
+
+Checklist lengkap: [docs/SEO-CHECKLIST.md](docs/SEO-CHECKLIST.md). Ranking tidak dijamin; ukur di Search Console.
+
+## Repo
+
+`erikz86/website-template-umum` — push menunggu repo dibuat + masuk scope token (Contents Read and write).
+
+Lisensi MIT, lihat [LICENSE](LICENSE).
