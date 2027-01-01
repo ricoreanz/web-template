@@ -4,9 +4,9 @@ Repo profesional template website **umum** — 6 varian siap pakai, bukan terbat
 
 ## 🎬 Demo
 
-[![Demo video web-template — klik untuk menonton](previews/demo-desktop.png)](demo-video/web-template-demo.mp4)
+[![Demo video web-template — klik untuk menonton](demo-video/web-template-demo.gif)](https://raw.githubusercontent.com/ricoreanz/web-template/main/demo-video/web-template-demo.mp4)
 
-▶️ **[Tonton demo video (27 detik, vertikal)](demo-video/web-template-demo.mp4)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar.
+▶️ **[Tonton demo video (27 detik, vertikal)](https://raw.githubusercontent.com/ricoreanz/web-template/main/demo-video/web-template-demo.mp4)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar. Di HP GitHub, klik tautan ini langsung memutar video (View raw).
 
 Buka **[demo/index.html](demo/index.html)** — galeri varian, klik kartu untuk demo live tiap varian. Atau jalankan lokal:
 
