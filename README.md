@@ -4,6 +4,10 @@ Repo profesional template website **umum** — 6 varian siap pakai, bukan terbat
 
 ## 🎬 Demo
 
+[![Demo video web-template — klik untuk menonton](previews/demo-desktop.png)](demo-video/web-template-demo.mp4)
+
+▶️ **[Tonton demo video (27 detik, vertikal)](demo-video/web-template-demo.mp4)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar.
+
 Buka **[demo/index.html](demo/index.html)** — galeri varian, klik kartu untuk demo live tiap varian. Atau jalankan lokal:
 
 ```bash
@@ -30,6 +34,7 @@ Preview tiap varian (desktop + HP) ada di folder [`previews/`](previews/).
 variants/   6 varian (index + subhalaman + privasi/syarat + feed/sitemap/robots)
 sitemap.xml + robots.txt root (demo + semua varian)
 demo/       galeri demo bisa diklik
+demo-video/ demo video vertikal (web-template-demo.mp4)
 docs/       panduan pakai & kustomisasi
 assets/     logo.svg + favicon.svg + og-<varian>.png (1200x630 per varian)
 previews/   screenshot desktop/HP tiap varian
@@ -55,6 +60,6 @@ Checklist lengkap: [docs/SEO-CHECKLIST.md](docs/SEO-CHECKLIST.md). Ranking tidak
 
 ## Repo
 
-`erikz86/website-template-umum` — push menunggu repo dibuat + masuk scope token (Contents Read and write).
+https://github.com/erikz86/web-template
 
 Lisensi MIT, lihat [LICENSE](LICENSE).
