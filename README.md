@@ -4,9 +4,9 @@ Repo profesional template website **umum** — 6 varian siap pakai, bukan terbat
 
 ## 🎬 Demo
 
-[![Demo video web-template — klik untuk menonton](demo-video/web-template-demo.gif)](https://raw.githubusercontent.com/ricoreanz/web-template/main/demo-video/web-template-demo.mp4)
+[![Demo video web-template — klik untuk menonton](demo-video/web-template-demo.gif)](https://ricoreanz.github.io/web-template/demo-video/)
 
-▶️ **[Tonton demo video (27 detik, vertikal)](https://raw.githubusercontent.com/ricoreanz/web-template/main/demo-video/web-template-demo.mp4)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar. Di HP GitHub, klik tautan ini langsung memutar video (View raw).
+▶️ **[Tonton demo video (27 detik, vertikal)](https://ricoreanz.github.io/web-template/demo-video/)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar. Klik GIF/tautan untuk membuka pemutar HTML5; video langsung diputar tanpa download.
 
 Buka **[demo/index.html](demo/index.html)** — galeri varian, klik kartu untuk demo live tiap varian. Atau jalankan lokal:
 
@@ -34,7 +34,7 @@ Preview tiap varian (desktop + HP) ada di folder [`previews/`](previews/).
 variants/   6 varian (index + subhalaman + privasi/syarat + feed/sitemap/robots)
 sitemap.xml + robots.txt root (demo + semua varian)
 demo/       galeri demo bisa diklik
-demo-video/ demo video vertikal (web-template-demo.mp4)
+demo-video/ pemutar HTML5 (index.html) + demo video vertikal (web-template-demo.mp4)
 docs/       panduan pakai & kustomisasi
 assets/     logo.svg + favicon.svg + og-<varian>.png (1200x630 per varian)
 previews/   screenshot desktop/HP tiap varian
