@@ -45,16 +45,37 @@ input,textarea,select{width:100%;padding:12px;border:1px solid var(--border);bor
 .wa-float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06351b!important;font-weight:900;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:50}
 .breadcrumb{color:var(--muted);font-size:14px;padding:18px 0 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* === Lapisan tampilan v2: header/logo besar proporsional === */
+header{backdrop-filter:saturate(1.4) blur(10px)}
+.nav{padding:18px 20px;gap:18px}
+.logo{font-size:30px;letter-spacing:-.5px;display:inline-flex;align-items:center;gap:10px}
+.logo::before{content:"";width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),transparent 160%);box-shadow:inset 0 0 0 2px var(--accent);flex:none}
+nav a{font-size:15px}
+.hero{position:relative;overflow:hidden}
+.card{transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+footer{padding:36px 20px}
+@media(max-width:640px){.logo{font-size:25px}.logo::before{width:28px;height:28px}.nav{padding:14px 16px}}
+
+:root{--accent:#f59e0b;--radius:0px;--font:'JetBrains Mono',ui-monospace,Menlo,monospace}
+body{font-family:var(--font)}
+h1{letter-spacing:-2px;text-transform:uppercase}
+.hero{text-align:left;max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
+.hero p{margin-left:0}
+.card,details,.btn,.cta,button{border-radius:0}
+.logo::before{border-radius:0}
+.thumb{background:linear-gradient(135deg,#451a03,#f59e0b);border-radius:0}
 </style></head><body>
 <a class="skip" href="#konten">Lewati ke konten utama</a>
 <header><div class="nav"><a class="logo" href="../../demo/" aria-label="YourBrand galeri demo">Your<b>Brand</b></a>
-<nav aria-label="Navigasi utama"><a href="#beranda" data-id="Beranda" data-en="Home">Beranda</a><a href="#isi" data-id="Isi" data-en="Content">Isi</a><a href="#faq">FAQ</a><a href="proyek.html">Proyek Pilihan</a><a href="tentang.html">Tentang Saya</a><a href="kontak.html">Hubungi Saya</a><a href="../../demo/">Demo</a></nav>
+<nav aria-label="Navigasi utama"><a href="#beranda" data-id="Beranda" data-en="Home">Beranda</a><a href="#isi" data-id="Isi" data-en="Content">Isi</a><a href="#faq">FAQ</a><a href="proyek.html">Proyek</a><a href="tentang.html">Tentang Saya</a><a href="kontak.html">Hubungi Saya</a><a href="../../demo/">Demo</a></nav>
 <button id="langBtn" type="button" aria-label="Ganti bahasa">EN</button><button id="themeBtn" type="button" aria-label="Ganti tema terang gelap">☀</button>
 <a class="cta" href="https://example.com/mulai?ref=YOUR_CODE" data-id="Mulai Sekarang" data-en="Get Started">Mulai Sekarang</a></div></header>
 <div class="hero" id="beranda"><span class="badge">🎨 <span data-id="Untuk kreator & profesional" data-en="For creators & professionals">Untuk kreator & profesional</span></span>
 <h1 data-id="Karya terbaik, cerita di baliknya." data-en="Best work, and the story behind it.">Karya terbaik, cerita di baliknya.</h1><p data-id="Galeri proyek, keahlian, dan tombol hubungi untuk kerja sama." data-en="Project gallery, skills, and a contact button for collaboration.">Galeri proyek, keahlian, dan tombol hubungi untuk kerja sama.</p>
 <a class="btn" href="https://example.com/mulai?ref=YOUR_CODE" data-id="Mulai Sekarang →" data-en="Get Started →">Mulai Sekarang →</a></div>
-<main class="wrap" id="konten"><section id="isi"><h2 data-id="Portofolio" data-en="Portfolio">Portofolio</h2><p class="sub" data-id="Sesuaikan kartu ini dengan konten Anda." data-en="Adapt these cards to your content.">Sesuaikan kartu ini.</p><div class="grid"><div class="card"><div class="thumb">🖼️</div><h3 data-id="Proyek Pilihan" data-en="Featured Project">Proyek Pilihan</h3><p data-id="Masalah, proses, dan hasil akhir." data-en="Problem, process, and final result.">Masalah, proses, dan hasil akhir.</p></div><div class="card"><div class="thumb">🧰</div><h3 data-id="Keahlian" data-en="Skills">Keahlian</h3><p data-id="Tools dan bidang yang dikuasai." data-en="Tools and fields mastered.">Tools dan bidang yang dikuasai.</p></div><div class="card"><div class="thumb">💬</div><h3 data-id="Testimoni" data-en="Testimonials">Testimoni</h3><p data-id="Kata klien dan rekan kerja." data-en="Words from clients and collaborators.">Kata klien dan rekan kerja.</p></div></div></section>
+<main class="wrap" id="konten"><section id="isi"><h2 data-id="Portofolio" data-en="Portfolio">Portofolio</h2><p class="sub" data-id="Sesuaikan kartu ini dengan konten Anda." data-en="Adapt these cards to your content.">Sesuaikan kartu ini.</p><div class="grid"><div class="card"><div class="thumb">🖼️</div><h3 data-id="Proyek: Website Toko Kopi" data-en="Featured Project">Proyek: Website Toko Kopi</h3><p data-id="Masalah, proses, dan hasil akhir." data-en="Problem, process, and final result.">Masalah, proses, dan hasil akhir.</p></div><div class="card"><div class="thumb">🧰</div><h3 data-id="Keahlian: Web, SEO, Video AI" data-en="Skills">Keahlian: Web, SEO, Video AI</h3><p data-id="Tools dan bidang yang dikuasai." data-en="Tools and fields mastered.">Tools dan bidang yang dikuasai.</p></div><div class="card"><div class="thumb">💬</div><h3 data-id="Testimoni" data-en="Testimonials">Testimoni</h3><p data-id="Kata klien dan rekan kerja." data-en="Words from clients and collaborators.">Kata klien dan rekan kerja.</p></div></div></section>
 
 <section id="faq"><h2>FAQ</h2>
 <details><summary data-id="Bagaimana cara pakai template ini?" data-en="How do I use this template?">Bagaimana cara pakai?</summary><p data-id="Ganti YourBrand, example.com, dan YOUR_CODE, lalu deploy ke hosting statis apa pun." data-en="Replace YourBrand, example.com, and YOUR_CODE, then deploy to any static host.">Ganti placeholder lalu deploy.</p></details>

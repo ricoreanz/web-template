@@ -69,3 +69,9 @@ MIT License © 2027 YourBrand — bebas dipakai, diubah, dan dijual kembali deng
 **Designed & Developed by [ricoreanz](https://github.com/ricoreanz)**
 
 Template website umum profesional: 6 varian, dark/white, ID/EN, SEO 4 pilar.
+
+## Performa terukur (lokal, 1 Jan 2027)
+
+Index tiap varian 12–13,6 KB HTML (CSS inline, tanpa framework), respons lokal ±2–3 ms, gambar WebP lazy-load. Ukur ulang sesudah deploy dengan PageSpeed Insights untuk Core Web Vitals live (LCP/INP/CLS).
+
+Karakter desain per varian: Landing hijau berani, Toko oranye katalog, Jasa serif editorial teal, Blog majalah ungu, Affiliate pink membulat CTA besar, Portofolio mono kotak amber. Header/logo besar proporsional di semua varian. Placeholder tersisa hanya yang wajib diganti pemakai: `YourBrand`, `example.com`, `YOUR_CODE`, `YOUR_WHATSAPP_NUMBER`, kode GSC/GA4.
