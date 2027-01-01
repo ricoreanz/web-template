@@ -4,9 +4,9 @@ Repo profesional template website **umum** — 6 varian siap pakai, bukan terbat
 
 ## 🎬 Demo
 
-[![Demo video web-template — klik untuk menonton](demo-video/web-template-demo.gif)](https://rawcdn.githack.com/ricoreanz/web-template/main/demo-video/index.html)
+[![Demo video web-template — klik untuk menonton](demo-video/web-template-demo.gif)](https://rawcdn.githack.com/ricoreanz/web-template/fd20554aa91086decf52b5cfbabf6bc9bdf193a5/demo-video/index.html)
 
-▶️ **[Tonton demo video (27 detik, vertikal)](https://rawcdn.githack.com/ricoreanz/web-template/main/demo-video/index.html)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar. Klik GIF/tautan untuk membuka pemutar HTML5; video langsung diputar tanpa download.
+▶️ **[Tonton demo video (27 detik, vertikal)](https://rawcdn.githack.com/ricoreanz/web-template/fd20554aa91086decf52b5cfbabf6bc9bdf193a5/demo-video/index.html)** — tampilan website + 6 pilihan varian, dark/white, ID/EN, SEO 4 pilar. Klik GIF/tautan untuk membuka pemutar HTML5; video langsung diputar tanpa download.
 
 Buka **[demo/index.html](demo/index.html)** — galeri varian, klik kartu untuk demo live tiap varian. Atau jalankan lokal:
 
