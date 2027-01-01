@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://example.com/variants/affiliate-promo/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://example.com/variants/affiliate-promo/produk.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/variants/affiliate-promo/perbandingan.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/variants/affiliate-promo/disclosure.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/variants/affiliate-promo/privasi.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://example.com/variants/affiliate-promo/syarat.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>

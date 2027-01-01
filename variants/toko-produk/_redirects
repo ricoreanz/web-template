@@ -1,0 +1,3 @@
+# Contoh 301 (Netlify/Cloudflare Pages): halaman lama -> halaman relevan
+/halaman-lama/ /halaman-baru/ 301
+/produk-lama/ /toko-produk/ 301
